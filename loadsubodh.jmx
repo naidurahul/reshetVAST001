@@ -104,6 +104,16 @@ logFile &lt;&lt; sampleData
             </elementProp>
           </HTTPSamplerProxy>
           <hashTree>
+          <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager"
+               testname="Playlist - gzip" enabled="true">
+  <collectionProp name="HeaderManager.headers">
+    <elementProp name="" elementType="Header">
+      <stringProp name="Header.name">Accept-Encoding</stringProp>
+      <stringProp name="Header.value">gzip</stringProp>
+    </elementProp>
+  </collectionProp>
+</HeaderManager>
+<hashTree/>
             <RegexExtractor guiclass="RegexExtractorGui" testclass="RegexExtractor" testname="Regular Expression Extractor just .mrouter" enabled="false">
               <stringProp name="RegexExtractor.useHeaders">false</stringProp>
               <stringProp name="RegexExtractor.refname">mrouter_url</stringProp>
