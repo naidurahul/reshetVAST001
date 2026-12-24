@@ -8,7 +8,7 @@
     </vmap:AdSource>
   </vmap:AdBreak>
 
-  <vmap:AdBreak timeOffset="00:05:00.000" breakType="linear" breakId="sbs-1">
+  <vmap:AdBreak timeOffset="00:03:00.000" breakType="linear" breakId="sbs-1">
     <vmap:AdSource id="sbs-1" allowMultipleAds="true" followRedirects="true">
       <vmap:AdTagURI templateType="vast1">
         <![CDATA[ https://raw.githubusercontent.com/bkas07/loadtest/refs/heads/main/singlead.xml ]]>
